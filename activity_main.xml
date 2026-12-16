@@ -1,34 +1,53 @@
 
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center"
-    android:orientation="vertical"
     android:padding="20dp">
 
     <TextView
-        android:layout_width="wrap_content"
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Toggle Button Demo"
-        android:textSize="26sp"
+        android:text="Login Form"
+        android:textSize="28sp"
         android:textStyle="bold"
-        android:layout_marginBottom="30dp"/>
+        android:gravity="center"
+        android:layout_marginTop="40dp" />
 
-    <ToggleButton
-        android:id="@+id/toggleButton"
-        android:layout_width="wrap_content"
+    <EditText
+        android:id="@+id/editUsername"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textOn="ON"
-        android:textOff="OFF"
-        android:checked="false"/>
+        android:hint="Enter Username"
+        android:inputType="text"
+        android:layout_below="@id/txtTitle"
+        android:layout_marginTop="30dp" />
+
+    <EditText
+        android:id="@+id/editPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Password"
+        android:inputType="textPassword"
+        android:layout_below="@id/editUsername"
+        android:layout_marginTop="15dp" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:layout_below="@id/editPassword"
+        android:layout_marginTop="20dp" />
 
     <TextView
-        android:id="@+id/txtStatus"
-        android:layout_width="wrap_content"
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Status: OFF"
-        android:textSize="22sp"
-        android:layout_marginTop="25dp"/>
+        android:text=""
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_below="@id/btnLogin"
+        android:layout_marginTop="20dp" />
 
-</LinearLayout>
+</RelativeLayout>
